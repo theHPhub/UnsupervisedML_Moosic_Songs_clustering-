@@ -61,27 +61,27 @@ After analyzing feature correlations, we selected five features with minimal red
 ### 1. Correlation Heatmap
 Shows how features relate — helped select 5 key attributes.
 
-![Correlation Heatmap](images/correlation_heatmap.png)
+![Correlation Heatmap](images/CorrelationHeatmap_toDecideFeatures.png)
 
 ### 2. PCA Scatter Plot
 Visualizes how songs group across two principal components.
 
-![PCA Scatter](images/pca_scatter.png)
+![PCA Scatter](images/ScatterPlot_clustersByPCA.png)
 
 ### 3. Silhouette Score Plot
 Identifies optimal number of clusters based on cohesion.
 
-![Silhouette Plot](images/silhouette_score.png)
+![Silhouette Plot](images/Silhoutte_Scores.png)
 
 ### 4. Songs per Cluster
 Bar chart showing how evenly songs were distributed.
 
-![Songs per Cluster](images/cluster_distribution.png)
+![Songs per Cluster](images/Songs_in_clusters.png)
 
 ### 5. Cluster Radar Charts
 Each cluster’s average feature values visualized as a “mood fingerprint”.
 
-![Cluster Radar](images/cluster_radar.png)
+![Cluster Radar](images/RadarChart/Cluster_7.png)
 
 ---
 
@@ -89,9 +89,9 @@ Each cluster’s average feature values visualized as a “mood fingerprint”.
 
 | File | Description |
 |------|--------------|
-| `moosic_case_study.ipynb` | Complete Jupyter Notebook for analysis |
-| `songs_raw.csv` | Original 5,000-song dataset before preprocessing |
-| `songs_clustered.csv` | Final clustered dataset with mood labels |
+| `UML_moosic_case_study.ipynb` | Complete Jupyter Notebook for analysis |
+| `spotify_data.csv` | Original 5,000-song dataset before preprocessing |
+| `songs_playlist_after_clustering.csv` | Final clustered dataset with mood labels |
 | `images/` | All visualization charts (PCA, heatmap, radar, etc.) |
 | `README.md` | This documentation file |
 
